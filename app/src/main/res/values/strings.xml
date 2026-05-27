@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">QRPresence</string>
+    <string-array name="spinnerAlProf">
+        <item>Aluno</item>
+        <item>Professor</item>
+    </string-array>
+
+    <string-array name="spinnerCurso">
+        <item>Sistemas de Informação</item>
+        <item>Nutrição</item>
+        <item>Arquitetura</item>
+        <item>Ed. Física</item>
+        <item>Engenharia Agrícola</item>
+        <item>Psicologia</item>
+        <item>Medicina</item>
+        <item>Direito</item>
+        <item>Odontologia</item>
+    </string-array>
+
+
+</resources>
